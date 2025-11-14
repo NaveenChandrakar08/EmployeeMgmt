@@ -177,10 +177,10 @@ MIT License - See LICENSE file for details
 
 ## 🙏 Acknowledgments
 
-- Original project by OnkarSagare27
 - Enhanced version with modern features and best practices
 - Built with Python, Tkinter, and MySQL
 
 ---
 
 **Note**: This is an educational project. For production use, consider additional security measures, proper authentication, and comprehensive testing.
+
